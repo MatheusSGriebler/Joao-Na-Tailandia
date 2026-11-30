@@ -612,3 +612,18 @@ body:not(.pagina-patrocinio) #rodape{
         font-size: 11px;
     }
 }
+#voltar{
+    align-self: flex-start;
+    background-color: rgb(179, 179, 179);
+    display: block;
+    font-family: 'Montserrat';
+    text-transform: uppercase;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 8px 30px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: transform 0.15s ease, background-color 0.15s ease;
+    margin-top: 25px;
+}
