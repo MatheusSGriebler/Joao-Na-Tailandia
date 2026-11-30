@@ -1,0 +1,569 @@
+*,
+*::before,
+*::after{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: #e7e7e7;
+    font-family: 'Montserrat';
+    padding-top: 40px;
+}
+#barra-apoio{
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 10;
+    width: 100%;
+    height: 40px;
+    box-sizing: border-box;
+    padding: 0 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    background-color: rgb(20, 20, 20);
+    color: #fff;
+    border-bottom: 2px solid rgb(211, 175, 55);
+    text-align: center;
+    font-size: 14px;
+    line-height: 1.2;
+}
+#barra-apoio span{
+    color: rgb(235, 207, 120);
+}
+#doar {
+    background-color: #ffffff;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 22px;
+    color: rgb(0, 0, 0);
+    text-align: center;
+    padding: 18px 24px;
+    border-radius: 18px;
+
+    max-width: 680px;
+    margin: 20px auto 22px;
+
+    box-shadow: 0 3px 12px rgba(50, 40, 10, 0.08);
+    border: 1px solid rgba(211, 175, 55, 0.65);
+    cursor: pointer;
+    transition: box-shadow 0.15s ease, transform 0.15s ease;
+}
+#doar:hover{
+    box-shadow: 0 4px 16px rgba(50, 40, 10, 0.14);
+    transform: translateY(-1px);
+}
+#doar:focus-visible{
+    outline: 2px solid rgb(211, 175, 55);
+    outline-offset: 3px;
+}
+#doar .botao-doar{
+    background-color: rgb(211, 175, 55);
+    display: block;
+    font-family: 'Montserrat';
+    text-transform: uppercase;
+    color: rgb(0, 0, 0);
+    border: none;
+    padding: 10px 32px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-weight: 700;
+    transition: transform 0.15s ease, background-color 0.15s ease;
+}
+#doar:hover .botao-doar{
+    background-color: rgb(226, 190, 69);
+}
+#doar p{
+    margin: 0;
+    font-size: 13px;
+    color: #4d4a42;
+}
+#doar p.pix-copiado{
+    color: #218838;
+    font-weight: 700;
+}
+#doar p.pix-erro{
+    color: #a3362d;
+    font-weight: 700;
+}
+#texto{
+    background-color: #f3f3f3;
+    padding: 16px 30px;
+    border-radius: 18px;
+    border-left: 3px solid rgb(211, 175, 55);
+    max-width: 900px;
+    margin: 20px auto;
+    line-height: 1.75;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.05);
+}
+#texto p{
+    white-space: pre-line;
+    margin: 0;
+}
+#texto p::first-line{
+    font-size: 1.2em;
+    font-weight: 700;
+    color: #55430f;
+}
+#carrossel{
+    max-width: 1000px;
+    margin: 42px auto 60px;
+    padding: 0 20px;
+    color: #171717;
+}
+#carrossel h2{
+    margin: 0 0 6px;
+    font-size: 24px;
+}
+#carrossel > p{
+    margin: 0 0 14px;
+    color: #555;
+    font-size: 14px;
+}
+.faixa-fotos{
+    display: flex;
+    gap: 12px;
+    overflow-x: auto;
+    padding: 6px 4px 14px;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: thin;
+    scrollbar-color: rgb(211, 175, 55) #e2e2e2;
+    -webkit-overflow-scrolling: touch;
+}
+.faixa-fotos:focus-visible{
+    outline: 2px solid rgb(211, 175, 55);
+    outline-offset: 2px;
+}
+.faixa-fotos img{
+    flex: 0 0 250px;
+    width: 250px;
+    height: 330px;
+    object-fit: cover;
+    border-radius: 12px;
+    scroll-snap-align: start;
+    background: #e2e2e2;
+    transition: transform 0.18s ease;
+}
+.faixa-fotos img:hover{
+    transform: translateY(-3px);
+}
+.faixa-fotos img.foto-destaque{
+    flex-basis: min(58vw, 560px);
+    width: min(58vw, 560px);
+}
+.faixa-fotos::-webkit-scrollbar{
+    height: 8px;
+}
+.faixa-fotos::-webkit-scrollbar-track{
+    background: #e2e2e2;
+    border-radius: 10px;
+}
+.faixa-fotos::-webkit-scrollbar-thumb{
+    background: rgb(211, 175, 55);
+    border-radius: 10px;
+}
+
+#patrocinios p{
+    font-size: 16px;
+}
+#patrocinios h1{
+    font-size: 24px;
+    text-align: center;
+}
+#patrocinios{
+    max-width: 900px;
+    margin: 0 auto 60px;
+    padding: 26px 30px;
+    background: #fff;
+    border: 1px solid rgba(211, 175, 55, 0.6);
+    border-radius: 14px;
+    text-align: center;
+}
+#patrocinios h1{
+    margin: 0 0 12px;
+}
+#patrocinios p{
+    max-width: 700px;
+    margin: 0 auto 18px;
+    line-height: 1.65;
+}
+#btn-patrocinio{
+    display: inline-block;
+    padding: 11px 24px;
+    border-radius: 24px;
+    background: rgb(211, 175, 55);
+    color: #171717;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+}
+#btn-patrocinio:hover{
+    background: rgb(226, 190, 69);
+}
+
+/* Página de proposta de patrocínio */
+.pagina-patrocinio{
+    margin: 0;
+    padding-top: 40px;
+    background: #e7e7e7;
+    color: #171717;
+}
+.patrocinio-hero{
+    min-height: 320px;
+    padding: 38px max(24px, calc((100% - 1080px) / 2));
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 36px;
+    background: #141414;
+    color: #fff;
+    border-bottom: 6px solid rgb(211, 175, 55);
+}
+.index-patrocinio-hero{
+    margin-left: -8px;
+    margin-right: -8px;
+}
+.apresentacao-index{
+    padding: 16px 24px 0;
+}
+.apresentacao-index .apresentacao-atleta{
+    margin-bottom: 50px;
+}
+.apresentacao-index #doar{
+    margin: 10px auto 0;
+}
+.patrocinio-hero-conteudo{
+    max-width: 780px;
+}
+.patrocinio-sobretitulo{
+    margin: 0 0 14px;
+    color: rgb(226, 190, 69);
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .2em;
+    line-height: 1.6;
+}
+.patrocinio-hero h1{
+    margin: 0 0 20px;
+    font-size: clamp(36px, 6vw, 68px);
+    font-weight: 900;
+    line-height: .98;
+    text-transform: uppercase;
+}
+.selos-atleta{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 9px;
+}
+.selos-atleta span{
+    padding: 8px 12px;
+    border: 1px solid #777;
+    border-radius: 3px;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+.selos-atleta span:first-child{
+    background: rgb(211, 175, 55);
+    border-color: rgb(211, 175, 55);
+    color: #171717;
+}
+.foto-atleta{
+    width: 210px;
+    height: 230px;
+    flex: 0 0 auto;
+    object-fit: cover;
+    object-position: center 30%;
+    border: 4px solid rgb(211, 175, 55);
+    border-radius: 8px;
+}
+.patrocinio-conteudo{
+    max-width: 1080px;
+    margin: 0 auto;
+    padding: 30px 24px 48px;
+}
+.apresentacao-atleta{
+    margin: 0 0 24px;
+    font-size: 17px;
+    line-height: 1.8;
+}
+.resumo-patrocinio, .lista-planos{
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+.info-patrocinio{
+    padding: 24px;
+    background: #fff;
+    border-radius: 9px;
+}
+.info-patrocinio h2, .planos-patrocinio > h2, .contato-patrocinio h2{
+    margin: 0 0 12px;
+    font-size: 23px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+.info-patrocinio p{
+    margin: 0 0 12px;
+    color: #4d4d4d;
+    line-height: 1.65;
+}
+.destinos-recurso{
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    list-style: none;
+}
+.destinos-recurso li{
+    padding: 7px 10px;
+    background: #eeeae0;
+    border-radius: 3px;
+    font-size: 13px;
+    font-weight: 600;
+}
+.planos-patrocinio{
+    margin-top: 30px;
+}
+.planos-patrocinio > h2{
+    margin-bottom: 16px;
+    font-size: 30px;
+}
+.pagina-planos .planos-patrocinio > h1{
+    margin: 0 0 16px;
+    font-size: 30px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+.plano{
+    min-height: 100%;
+    padding: 24px;
+    border: 2px solid #b6b6b6;
+    border-radius: 10px;
+}
+.plano-ouro{
+    background: #141414;
+    border-color: rgb(211, 175, 55);
+    color: #fff;
+}
+.plano-prata{
+    background: #fff;
+}
+.plano-topo{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 8px;
+}
+.plano-topo h2, .plano-topo h3{
+    margin: 0;
+    color: rgb(211, 175, 55);
+    font-size: 25px;
+    text-transform: uppercase;
+}
+.plano-prata .plano-topo h2, .plano-prata .plano-topo h3{
+    color: #777;
+}
+.plano-topo span{
+    padding: 5px 8px;
+    border-radius: 3px;
+    background: rgb(211, 175, 55);
+    color: #171717;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+}
+.plano-prata .plano-topo span{
+    background: #777;
+    color: #fff;
+}
+.preco-plano{
+    margin: 14px 0;
+    font-size: 42px;
+    font-weight: 900;
+}
+.plano ul{
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+.plano li{
+    padding: 7px 0;
+    border-top: 1px solid rgba(120, 120, 120, .2);
+    font-size: 14px;
+    line-height: 1.5;
+}
+.contato-patrocinio{
+    margin-top: 80px;
+    padding: 24px;
+    background: #141414;
+    color: #fff;
+    text-align: center;
+}
+.contato-patrocinio h2{
+    font-size: 21px;
+}
+.contato-patrocinio p{
+    color: #ddd;
+}
+.contato-patrocinio > a{
+    display: inline-block;
+    margin: 4px 0 10px;
+    padding: 11px 20px;
+    background: rgb(211, 175, 55);
+    border-radius: 24px;
+    color: #171717;
+    font-weight: 700;
+    text-decoration: none;
+}
+.contato-patrocinio .contato-redes{
+    margin: 6px 0 0;
+    font-size: 13px;
+}
+.contato-redes a{
+    color: rgb(235, 207, 120);
+}
+@media (max-width: 600px){
+    #barra-apoio{
+        gap: 4px;
+        font-size: 12px;
+    }
+    #doar, #texto{
+        margin-left: 16px;
+        margin-right: 16px;
+    }
+    #doar{
+        flex-direction: column;
+        gap: 10px;
+        padding: 18px 16px;
+    }
+    #texto{
+        padding: 12px 20px;
+        border-radius: 20px;
+    }
+    #carrossel{
+        margin-top: 32px;
+        padding: 0 16px;
+    }
+    .faixa-fotos img{
+        flex-basis: 72vw;
+        width: 72vw;
+        height: 280px;
+    }
+    .faixa-fotos img.foto-destaque{
+        flex-basis: 84vw;
+        width: 84vw;
+    }
+    #patrocinios{
+        margin: 0 16px 40px;
+        padding: 22px 18px;
+    }
+    .patrocinio-hero{
+        min-height: auto;
+        padding: 30px 20px;
+        align-items: flex-start;
+        gap: 18px;
+    }
+    .patrocinio-hero h1{
+        font-size: clamp(30px, 9vw, 44px);
+    }
+    .patrocinio-sobretitulo{
+        font-size: 9px;
+        letter-spacing: .12em;
+    }
+    .foto-atleta{
+        width: 92px;
+        height: 120px;
+        border-width: 3px;
+    }
+    .selos-atleta span{
+        padding: 6px 8px;
+        font-size: 9px;
+    }
+    .patrocinio-conteudo{
+        padding: 24px 16px 36px;
+    }
+    .apresentacao-atleta{
+        font-size: 15px;
+    }
+    .resumo-patrocinio, .lista-planos{
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+    .info-patrocinio, .plano{
+        padding: 20px;
+    }
+    .planos-patrocinio > h2{
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 760px){
+    .patrocinio-hero{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+        padding: 28px 20px;
+    }
+    .patrocinio-hero-conteudo{
+        width: 100%;
+    }
+    .patrocinio-hero h1{
+        font-size: clamp(34px, 9vw, 52px);
+    }
+    .foto-atleta{
+        width: 150px;
+        height: 170px;
+    }
+    .apresentacao-index{
+        padding: 16px 20px 0;
+    }
+    .apresentacao-index .apresentacao-atleta{
+        font-size: 15px;
+        line-height: 1.6;
+    }
+    #doar{
+        width: calc(100% - 32px);
+        margin: 10px auto 20px;
+    }
+    #texto{
+        width: calc(100% - 32px);
+    }
+    #patrocinios{
+        width: calc(100% - 32px);
+    }
+    .patrocinio-conteudo{
+        width: 100%;
+    }
+    .resumo-patrocinio, .lista-planos{
+        grid-template-columns: 1fr;
+    }
+    .plano{
+        min-height: 0;
+    }
+    .contato-patrocinio{
+        margin-top: 32px;
+        padding: 20px 16px;
+    }
+}
+
+@media (max-width: 380px){
+    #barra-apoio{
+        font-size: 11px;
+        padding: 0 6px;
+    }
+    .patrocinio-sobretitulo{
+        font-size: 8px;
+        letter-spacing: .08em;
+    }
+    .selos-atleta span{
+        font-size: 8px;
+    }
+}
