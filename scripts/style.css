@@ -567,3 +567,48 @@ body{
         font-size: 8px;
     }
 }
+#rodape{
+    width: 100%;
+    min-height: 44px;
+    padding: 9px 18px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 8px 22px;
+    background: rgb(20, 20, 20);
+    color: #ddd;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.4;
+}
+#rodape a{
+    color: rgb(235, 207, 120);
+    text-decoration: none;
+}
+#rodape a:hover{
+    text-decoration: underline;
+}
+#rodape .credito{
+    color: #aaa;
+}
+body:not(.pagina-patrocinio) #rodape{
+    width: calc(100% + 16px);
+    margin-left: -8px;
+}
+.pagina-patrocinio{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+.pagina-patrocinio main{
+    flex: 1;
+}
+@media (max-width: 600px){
+    #rodape{
+        min-height: 0;
+        padding: 10px 14px;
+        gap: 6px 14px;
+        font-size: 11px;
+    }
+}
